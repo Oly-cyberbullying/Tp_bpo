@@ -5,6 +5,7 @@ public class Main {
 
             ClientSimple s = new ClientSimple("Julien", "69695");
             System.out.println(s);
-
+            ColisSimple h = new ColisSimple("696969", 5.5, s);
+            System.out.println(h);
     }
 }
